@@ -15,9 +15,8 @@ Estudiante de **Ingeniería Informática** (UNAJ) enfocando mi carrera en el des
 
 ### 🚀 Sobre mí
 
-- 💻 **Backend & Apps en Python:** Desarrollo de APIs RESTful con **FastAPI** y aplicaciones móviles/de escritorio multiplataforma con **Flet** y **Flutter**.
+- 💻 **Backend & Apps en Python:** Desarrollo de APIs RESTful con **FastAPI** y aplicaciones móviles/de escritorio multiplataforma.
 - 🤖 **Automatización & AI Engineering:** Construcción de asistentes virtuales y flujos automatizados con **n8n**, integrando LLMs, WhatsApp API y bases de datos en tiempo real.
-- 🐧 **Infraestructura & Linux:** Administración de entornos Linux (Ubuntu), contenedores con **Docker** y fundamentos de seguridad defensiva.
 - 🎯 **Objetivo actual:** Consolidar experiencia profesional como **Python Backend Developer** mientras construyo proyectos aplicados hacia **AI Engineering**.
 
 ---
