@@ -58,7 +58,7 @@ Estudiante de **Ingeniería Informática** (UNAJ) enfocando mi carrera en el des
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| **AppRadio** | App Android para gestión operativa de inventario de radios HT, asignación por sectores y seguimiento de reparaciones con alertas de reincidencia. | `Python` `Flet` `SQLite` |
+| **[RadioApp](https://github.com/EzeSanchez2/RadioApp)**| App Android para gestión operativa de inventario de radios HT, asignación por sectores y seguimiento de reparaciones con alertas de reincidencia. | `Python` `Flet` `SQLite` |
 
 ---
 
