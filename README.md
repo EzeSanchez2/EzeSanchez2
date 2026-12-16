@@ -7,7 +7,7 @@
   <li>👋 Hola , soy Eze </li>
   <li>❤️ Me encanta crear aplicaciones mobiles y sitios webs</li>
   <li>🌱 De forma individual aprendo inteligencia artificial </li>
-  <li>💼 Soy desarrollador full stack en sitios freelancer como fiver.</li>
+  <li>💼 Soy desarrollador BackEnd python.</li>
   <li>🧐 Portfolio Website, ...</li>
 </ul>
 
