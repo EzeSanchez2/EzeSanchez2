@@ -7,7 +7,7 @@ Estudiante de **Ingeniería Informática** (UNAJ) enfocando mi carrera en el des
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/)
-[![Portafolio / Copel AI](https://img.shields.io/badge/Copel_AI-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://copelai.com.ar)
+
 
 </div>
 
