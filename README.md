@@ -59,6 +59,7 @@ Estudiante de **Ingeniería Informática** (UNAJ) enfocando mi carrera en el des
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | **[RadioApp](https://github.com/EzeSanchez2/RadioApp)**| App Android para gestión operativa de inventario de radios HT, asignación por sectores y seguimiento de reparaciones con alertas de reincidencia. | `Python` `Flet` `SQLite` |
+| **[AutorizacionAgentes](https://github.com/EzeSanchez2/AutorizacionAgentes)**|Aplicación móvil y API REST desarrollada para gestionar y auditar retiros anticipados e ingresos demorados de agentes de seguridad. | `Python` `FastApi` `PostgreSQL` `Flet` `sqlalchemy` `rest-api` | 
 
 ---
 
